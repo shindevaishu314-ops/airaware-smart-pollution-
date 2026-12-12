@@ -1,0 +1,6 @@
+{
+  "name": "AirAware – Smart Air Pollution Monitoring System",
+  "description": "Understand local air quality with interactive AQI dashboards, pollutant breakdowns, trend charts, health precautions, and an AI assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
